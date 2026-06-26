@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 21st Birthday Astha! 🎂✨</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Nunito:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── LOADING SCREEN ───────────────────────────────── -->
+  <div id="loader" style="cursor: pointer;">
+    <div class="ld-cake">🎂</div>
+    <div class="ld-name">ASTHA</div>
+    <div class="ld-subtitle">Ready!</div>
+    <div class="ld-msg">Click anywhere to open ✨</div>
+    <div class="ld-dots">
+      <span></span><span></span><span></span>
+    </div>
+    <div class="ld-bar-wrap">
+      <div class="ld-bar"></div>
+    </div>
+  </div>
+
+  <!-- ── AUDIO ─────────────────────────── -->
+  <audio id="bgMusic" src="a.mp3" loop preload="auto"></audio>
+
+  <!-- Music toggle button -->
+  <div id="musicLabel">🎵 Now Playing</div>
+  <button id="musicBtn" title="Toggle music">🎵</button>
+
+  <!-- ── Background blobs ───────────── -->
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+
+  <!-- ── Watermark ─────────────────── -->
+  <div class="wm">21</div>
+
+  <!-- ── Fixed animation layers ─────── -->
+  <div id="confettiLayer"></div>
+  <div id="balloonLayer"></div>
+  <div id="emojiLayer"></div>
+
+  <!-- ── Sparkle pins ──────────────── -->
+  <div class="sparkle" style="top:9%;left:4%">
+    <svg width="28" height="28" viewBox="0 0 30 30"><path d="M15 0l1.2 13.8L30 15l-13.8 1.2L15 30l-1.2-13.8L0 15l13.8-1.2Z" fill="#E91E8C"/></svg>
+  </div>
+  <div class="sparkle" style="top:14%;right:6%;animation-delay:.6s">
+    <svg width="20" height="20" viewBox="0 0 30 30"><path d="M15 0l1.2 13.8L30 15l-13.8 1.2L15 30l-1.2-13.8L0 15l13.8-1.2Z" fill="#FFB347"/></svg>
+  </div>
+  <div class="sparkle" style="top:55%;left:2%;animation-delay:1.1s">
+    <svg width="24" height="24" viewBox="0 0 30 30"><path d="M15 0l1.2 13.8L30 15l-13.8 1.2L15 30l-1.2-13.8L0 15l13.8-1.2Z" fill="#C8A2C8"/></svg>
+  </div>
+  <div class="sparkle" style="top:42%;right:3%;animation-delay:1.7s">
+    <svg width="17" height="17" viewBox="0 0 30 30"><path d="M15 0l1.2 13.8L30 15l-13.8 1.2L15 30l-1.2-13.8L0 15l13.8-1.2Z" fill="#FF6FA7"/></svg>
+  </div>
+  <div class="sparkle" style="bottom:22%;left:6%;animation-delay:.3s">
+    <svg width="22" height="22" viewBox="0 0 30 30"><path d="M15 0l1.2 13.8L30 15l-13.8 1.2L15 30l-1.2-13.8L0 15l13.8-1.2Z" fill="#E91E8C"/></svg>
+  </div>
+  <div class="sparkle" style="bottom:30%;right:5%;animation-delay:2.1s">
+    <svg width="19" height="19" viewBox="0 0 30 30"><path d="M15 0l1.2 13.8L30 15l-13.8 1.2L15 30l-1.2-13.8L0 15l13.8-1.2Z" fill="#FFB347"/></svg>
+  </div>
+
+  <!-- ── HERO ──────────────────────── -->
+  <div class="hero">
+    <div class="hero-title">Happy Birthday,<br>Astha! 🎂</div>
+    <div class="hero-sub">✨ &nbsp; The Big 21 &nbsp; ✨</div>
+  </div>
+
+  <!-- ── MAIN LETTER ────────────────── -->
+  <div class="wrapper">
+
+    <!-- POLAROID PHOTO -->
+    <div class="photo-wrap">
+      <div class="polaroid">
+
+        <!-- SVG badge -->
+        <svg class="badge" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+          <!-- Outer ring -->
+          <circle cx="40" cy="40" r="38" fill="#E91E8C"/>
+          <!-- Star ring decoration -->
+          <circle cx="40" cy="40" r="36" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <!-- Inner white ring -->
+          <circle cx="40" cy="40" r="30" fill="none" stroke="white" stroke-width="1.5"/>
+          <!-- Text "21" -->
+          <text x="40" y="34" text-anchor="middle" fill="white"
+            font-family="'Dancing Script', cursive" font-size="22" font-weight="bold" dominant-baseline="middle">21</text>
+          <!-- "st!" -->
+          <text x="40" y="52" text-anchor="middle" fill="#FFD700"
+            font-family="Arial" font-size="11" font-weight="bold" dominant-baseline="middle">st! 🎉</text>
+        </svg>
+
+        <img src="img__3_.jpg" alt="Astha – The Birthday Queen!" />
+        <div class="pol-caption">Astha 💕</div>
+      </div>
+    </div>
+
+    <!-- LETTER CARD -->
+    <div class="letter">
+
+      <div class="l-date">📅 June 27, 2026 &nbsp;·&nbsp; A day the world got luckier 🌸</div>
+
+      <div class="l-greet">Hey Astha!! 🌺🎊</div>
+
+      <div class="l-body">
+
+        <p>
+          Happy 21st birthday to someone who truly deserves every single good thing
+          coming her way — <span class="hl">today and always</span>. 🎉
+          You stepping into 21 feels like the universe finally catching up to how
+          incredible you already are.
+        </p>
+
+        <p>
+          Watching you move through life so <span class="hl">boldly and independently</span>
+          is one of the most genuinely inspiring things I've seen. 💪
+          You remind me every day that it's okay to bet on yourself — and that's
+          a gift not everyone knows how to give.
+        </p>
+
+        <!-- Smile callout -->
+        <div class="smile-box">
+          <span>😁</span>
+          <p>
+            That smile of yours lights up every single room you walk into —
+            it's warm, it's real, and it makes everyone around you feel at ease.
+            Never stop smiling, Astha. It's one of your most beautiful superpowers. 💖
+          </p>
+        </div>
+
+        <p>
+          Thank you for being exactly who you are without apology —
+          it quietly makes <span class="hl">everyone around you a little braver</span>
+          without you even realising it. 🥂
+          Here's to 21 being your most fearless, most fun, most <em>you</em> year yet!
+        </p>
+
+        <p>
+          Still figuring out how to be as cool as you — at 23, no less —
+        </p>
+      </div>
+
+      <div class="sig">Your proud and happy friend 🫶</div>
+      <div class="sig-sub">P.S. — Wishing you the most beautiful birthday and an even more beautiful year ahead. 🎂💕</div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">✨ made with so much love for the most amazing Astha ✨</div>
+
+  <!-- ══════════════════════════════════════════════════════
+       JAVASCRIPT — All animations
+  ══════════════════════════════════════════════════════ -->
+  <script src="script.js"></script>
+</body>
+</html>
